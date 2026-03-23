@@ -1,2 +1,9 @@
-# restaurant-menu-app
-This project is a Restaurant Menu App designed to display food and drink options in a clear and organized way. The app allows users to browse menu items, view descriptions and prices, and easily navigate through different categories. The goal of this project is to create a simple and user-friendly interface that enhances the customer experience.
+# Restaurant Menu App
+
+## Description
+This project is a restaurant menu app that allows users to view menu items.
+
+## Must-Have Features
+1. Display a list of menu items (food and drinks)
+2. Show prices and descriptions
+3. Allow users to filter or search menu items
